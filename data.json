@@ -1,8 +1,42 @@
 {
- "generated_at": "2026-11-29T00:36:55Z",
+ "generated_at": "2026-11-29T23:11:03Z",
  "since": "2026-11-24",
  "build": "Nov 19 build v3 (fresh rebuild)",
- "clips": [],
+ "clips": [
+  {
+   "id": "SingleElatedFungusDancingBaby-lMU6y1mk7XOkCvJV",
+   "title": "**DROPS** GTA VI Road to Affiliate JOIN",
+   "game": "Grand Theft Auto VI",
+   "source": "twitch",
+   "origin_url": "https://www.twitch.tv/headgeek81/clip/SingleElatedFungusDancingBaby-lMU6y1mk7XOkCvJV",
+   "made": "2026-11-29T23:10:58Z",
+   "slot": "2026-12-13T17:00:00Z",
+   "caption_mode": "none",
+   "yt_id": "IWYr0AZTMu0",
+   "yt_url": "https://youtu.be/IWYr0AZTMu0",
+   "yt_error": "",
+   "captions": {
+    "yt_title": "**DROPS** GTA VI Road to Affiliate JOIN | Grand Theft Auto VI #Shorts",
+    "yt_desc": "**DROPS** GTA VI Road to Affiliate JOIN in Grand Theft Auto VI.\n\nWatch me play LIVE on Twitch: https://twitch.tv/headgeek81\nSubscribe for more chaos: youtube.com/@HeadGeek81\n\nHeadGeek81 is a gaming streamer on Twitch. Clips from Grand Theft Auto VI, loud reactions, jump scares and unfiltered live moments. Follow and come hang out: https://twitch.tv/headgeek81\n\n#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer #GamerCommunity",
+    "yt_tags": [
+     "Grand Theft Auto VI gameplay",
+     "gaming",
+     "twitch streamer",
+     "HeadGeek81",
+     "gaming clips",
+     "twitch clips",
+     "funny gaming moments"
+    ],
+    "fb": "**DROPS** GTA VI Road to Affiliate JOIN (Grand Theft Auto VI)\n\nLIVE on Twitch: twitch.tv/headgeek81 \ud83c\udfae\nFull video on YouTube: https://youtu.be/IWYr0AZTMu0\n#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer",
+    "ig": "**DROPS** GTA VI Road to Affiliate JOIN (Grand Theft Auto VI)\n\nCatch me LIVE on Twitch: twitch.tv/headgeek81 (link in bio) \ud83c\udfae\n#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer #GamerCommunity #TwitchClips",
+    "tt": "**DROPS** GTA VI Road to Affiliate JOIN (Grand Theft Auto VI)\n#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer",
+    "tt_comment": "Catch the full run LIVE on Twitch: twitch.tv/headgeek81 \ud83c\udfae #GrandTheftAutoVI #GamingCommunity #GameplayClips",
+    "fb_comment": "Be honest, would you have survived this? Tell me below \ud83d\udc47",
+    "tags": "#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer #GamerCommunity #TwitchClips"
+   },
+   "video_url": "https://github.com/headgeek81/headgeek81.github.io/releases/download/tiktok/SingleElatedFungusDancingBaby-lMU6y1mk7XOkCvJV.mp4"
+  }
+ ],
  "tiktok_posted": [
   {
    "id": "7710650342542675213",
@@ -19,13 +53,6 @@
    "status": "from_kit"
   },
   {
-   "id": "7712713797349281037",
-   "url": "https://www.tiktok.com/@headgeek81/video/7712713797349281037",
-   "title": "",
-   "at": "2026-11-27T05:08:54Z",
-   "status": "queued"
-  },
-  {
    "id": "7712663018886139150",
    "url": "https://www.tiktok.com/@headgeek81/video/7712663018886139150",
    "title": "",
@@ -37,13 +64,20 @@
    "url": "https://www.tiktok.com/@headgeek81/video/7712657844935331085",
    "title": "",
    "at": "2026-11-27T01:31:50Z",
-   "status": "needs_download"
+   "status": "queued"
   },
   {
    "id": "7712652696548904206",
    "url": "https://www.tiktok.com/@headgeek81/video/7712652696548904206",
    "title": "",
    "at": "2026-11-27T01:11:49Z",
+   "status": "needs_download"
+  },
+  {
+   "id": "7712647536690924814",
+   "url": "https://www.tiktok.com/@headgeek81/video/7712647536690924814",
+   "title": "",
+   "at": "2026-11-27T00:51:48Z",
    "status": "queued"
   },
   {
@@ -58,7 +92,7 @@
    "url": "https://www.tiktok.com/@headgeek81/video/7710647996333051150",
    "title": "Bridge Jumping (I lost my front bumper lol) Tried to look cool in Grand Theft Auto VI. Chat has the receipts. Come watch Grand Theft Auto VI get ruined live. Link pinned below.",
    "at": "2026-11-25T16:50:00Z",
-   "status": "queued"
+   "status": "from_kit"
   },
   {
    "id": "7710655628749901069",
@@ -72,7 +106,7 @@
    "url": "https://www.tiktok.com/@headgeek81/video/7711546928512634125",
    "title": "",
    "at": "2026-11-24T01:40:55Z",
-   "status": "queued"
+   "status": "needs_download"
   },
   {
    "id": "7711541715672337678",
@@ -86,7 +120,7 @@
    "url": "https://www.tiktok.com/@headgeek81/video/7711536593194028301",
    "title": "",
    "at": "2026-11-24T01:00:54Z",
-   "status": "needs_download"
+   "status": "queued"
   },
   {
    "id": "7711531502772751630",
@@ -173,8 +207,15 @@
    "status": "from_kit"
   },
   {
-   "id": "7712647536690924814",
-   "url": "https://www.tiktok.com/@headgeek81/video/7712647536690924814",
+   "id": "7710650894630653197",
+   "url": "https://www.tiktok.com/@headgeek81/video/7710650894630653197",
+   "title": "Grand Theft Auto VI is a comedy and I am the punchline. Rate my fail ...",
+   "at": "",
+   "status": "queued"
+  },
+  {
+   "id": "7712713797349281037",
+   "url": "https://www.tiktok.com/@headgeek81/video/7712713797349281037",
    "title": "",
    "at": "",
    "status": "queued"
@@ -217,25 +258,25 @@
    ]
   },
   {
-   "at": "2026-11-29T00:36:55Z",
+   "at": "2026-11-29T23:11:03Z",
    "dry_run": false,
-   "url": "https://github.com/headgeek81/ClipBot/actions/runs/46207051001",
+   "url": "https://github.com/headgeek81/ClipBot/actions/runs/46321580652",
    "events": [
     {
      "kind": "attention",
-     "text": "TikTok video \"7712657844935331085\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7712657844935331085"
+     "text": "TikTok video \"7712652696548904206\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7712652696548904206"
     },
     {
      "kind": "attention",
-     "text": "TikTok video \"7711536593194028301\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7711536593194028301"
+     "text": "TikTok video \"7711546928512634125\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7711546928512634125"
     },
     {
-     "kind": "attention",
-     "text": "TikTok video \"7711526242301873421\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7711526242301873421"
+     "kind": "scheduled",
+     "text": "YouTube: \"**DROPS** GTA VI Road to Affiliate JOIN\" for Dec 13"
     },
     {
-     "kind": "info",
-     "text": "Everything is scheduled for the next 14 days, so \"**DROPS** GTA VI Road to Affiliate JOIN\" waits for a later run."
+     "kind": "kit",
+     "text": "Kit ready: \"**DROPS** GTA VI Road to Affiliate JOIN\" for Sun Dec 13"
     }
    ]
   }
