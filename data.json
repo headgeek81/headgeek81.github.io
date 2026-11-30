@@ -1,9 +1,16 @@
 {
- "generated_at": "2026-11-30T00:10:59Z",
+ "generated_at": "2026-11-30T01:21:07Z",
  "since": "2026-11-24",
  "build": "Nov 19 build v3 (fresh rebuild)",
  "clips": [],
  "tiktok_posted": [
+  {
+   "id": "7713761093692230926",
+   "url": "https://www.tiktok.com/@headgeek81/video/7713761093692230926",
+   "title": "",
+   "at": "2026-11-30T00:53:07Z",
+   "status": "queued"
+  },
   {
    "id": "7713743262019800334",
    "url": "https://www.tiktok.com/@headgeek81/video/7713743262019800334",
@@ -16,21 +23,14 @@
    "url": "https://www.tiktok.com/@headgeek81/video/7710650894630653197",
    "title": "Grand Theft Auto VI is a comedy and I am the punchline. Rate my fail from 1 to 10. Come watch Grand Theft Auto VI get ruined live. Link pinned below.",
    "at": "2026-11-29T16:00:00Z",
-   "status": "needs_download"
+   "status": "queued"
   },
   {
-   "id": "7710650342542675213",
-   "url": "https://www.tiktok.com/@headgeek81/video/7710650342542675213",
-   "title": "Stole Dwight Schrute's car and wrecked it - What do you think Dwight would do about it?",
-   "at": "2026-11-28T16:00:00Z",
-   "status": "from_kit"
-  },
-  {
-   "id": "7710649638629526798",
-   "url": "https://www.tiktok.com/@headgeek81/video/7710649638629526798",
-   "title": "Just for that, I'm taking your hat",
-   "at": "2026-11-27T17:55:00Z",
-   "status": "from_kit"
+   "id": "7712713797349281037",
+   "url": "https://www.tiktok.com/@headgeek81/video/7712713797349281037",
+   "title": "",
+   "at": "2026-11-27T05:08:54Z",
+   "status": "queued"
   },
   {
    "id": "7712663018886139150",
@@ -58,27 +58,13 @@
    "url": "https://www.tiktok.com/@headgeek81/video/7712647536690924814",
    "title": "",
    "at": "2026-11-27T00:51:48Z",
-   "status": "queued"
+   "status": "needs_download"
   },
   {
    "id": "7710648925174172941",
    "url": "https://www.tiktok.com/@headgeek81/video/7710648925174172941",
    "title": "Catch me singing along to the Vice City radio twitch.tv/headgeek81",
    "at": "2026-11-26T16:55:00Z",
-   "status": "queued"
-  },
-  {
-   "id": "7710647996333051150",
-   "url": "https://www.tiktok.com/@headgeek81/video/7710647996333051150",
-   "title": "Bridge Jumping (I lost my front bumper lol) Tried to look cool in Grand Theft Auto VI. Chat has the receipts. Come watch Grand Theft Auto VI get ruined live. Link pinned below.",
-   "at": "2026-11-25T16:50:00Z",
-   "status": "from_kit"
-  },
-  {
-   "id": "7710655628749901069",
-   "url": "https://www.tiktok.com/@headgeek81/video/7710655628749901069",
-   "title": "Wrecked my bike lol",
-   "at": "2026-11-25T16:20:00Z",
    "status": "queued"
   },
   {
@@ -100,7 +86,7 @@
    "url": "https://www.tiktok.com/@headgeek81/video/7711536593194028301",
    "title": "",
    "at": "2026-11-24T01:00:54Z",
-   "status": "queued"
+   "status": "needs_download"
   },
   {
    "id": "7711531502772751630",
@@ -187,11 +173,39 @@
    "status": "from_kit"
   },
   {
-   "id": "7712713797349281037",
-   "url": "https://www.tiktok.com/@headgeek81/video/7712713797349281037",
+   "id": "7713755936816385293",
+   "url": "https://www.tiktok.com/@headgeek81/video/7713755936816385293",
    "title": "",
    "at": "",
-   "status": "needs_download"
+   "status": "queued"
+  },
+  {
+   "id": "7710650342542675213",
+   "url": "https://www.tiktok.com/@headgeek81/video/7710650342542675213",
+   "title": "Stole Dwight Schrute's car and wrecked it - What do you think Dwight ...",
+   "at": "",
+   "status": "from_kit"
+  },
+  {
+   "id": "7710649638629526798",
+   "url": "https://www.tiktok.com/@headgeek81/video/7710649638629526798",
+   "title": "Just for that, I'm taking your hat ...",
+   "at": "",
+   "status": "from_kit"
+  },
+  {
+   "id": "7710647996333051150",
+   "url": "https://www.tiktok.com/@headgeek81/video/7710647996333051150",
+   "title": "Bridge Jumping (I lost my front bumper lol) Tried to look cool...",
+   "at": "",
+   "status": "queued"
+  },
+  {
+   "id": "7710655628749901069",
+   "url": "https://www.tiktok.com/@headgeek81/video/7710655628749901069",
+   "title": "Wrecked my bike lol #...",
+   "at": "",
+   "status": "queued"
   }
  ],
  "runs": [
@@ -231,17 +245,13 @@
    ]
   },
   {
-   "at": "2026-11-30T00:10:59Z",
+   "at": "2026-11-30T01:21:07Z",
    "dry_run": false,
-   "url": "https://github.com/headgeek81/ClipBot/actions/runs/46327171085",
+   "url": "https://github.com/headgeek81/ClipBot/actions/runs/46334131265",
    "events": [
     {
      "kind": "attention",
-     "text": "TikTok video \"Grand Theft Auto VI is a comedy and I am the punchline. Rate my fail from 1 to 10. Come watch Grand Theft Auto VI get ruined live. Link pinned below.\" needs to be downloaded by hand and "
-    },
-    {
-     "kind": "attention",
-     "text": "TikTok video \"7712713797349281037\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7712713797349281037"
+     "text": "TikTok video \"7712647536690924814\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7712647536690924814"
     },
     {
      "kind": "info",
