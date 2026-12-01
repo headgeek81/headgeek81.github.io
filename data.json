@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T07:45:28Z",
+ "generated_at": "2026-12-01T08:34:09Z",
  "since": "2026-11-24",
  "build": "Nov 19 build v3 (fresh rebuild)",
  "clips": [],
@@ -16,6 +16,13 @@
    "url": "https://www.tiktok.com/@headgeek81/video/7714130227235966221",
    "title": "",
    "at": "2026-12-01T00:45:16Z",
+   "status": "queued"
+  },
+  {
+   "id": "7714130045731704078",
+   "url": "https://www.tiktok.com/@headgeek81/video/7714130045731704078",
+   "title": "Watch my key gaming highlights. Thanks for joining the action and celebrating every play. Join my next LIVE for more intense gameplay!",
+   "at": "2026-12-01T00:44:47Z",
    "status": "queued"
   },
   {
@@ -44,7 +51,7 @@
    "url": "https://www.tiktok.com/@headgeek81/video/7713771432815152397",
    "title": "",
    "at": "2026-11-30T01:33:08Z",
-   "status": "queued"
+   "status": "needs_download"
   },
   {
    "id": "7713761093692230926",
@@ -79,6 +86,13 @@
    "url": "https://www.tiktok.com/@headgeek81/video/7710650342542675213",
    "title": "Stole Dwight Schrute's car and wrecked it - What do you think Dwight would do about it?",
    "at": "2026-11-28T16:00:00Z",
+   "status": "from_kit"
+  },
+  {
+   "id": "7710649638629526798",
+   "url": "https://www.tiktok.com/@headgeek81/video/7710649638629526798",
+   "title": "Just for that, I'm taking your hat",
+   "at": "2026-11-27T17:55:00Z",
    "status": "from_kit"
   },
   {
@@ -194,25 +208,11 @@
    "status": "from_kit"
   },
   {
-   "id": "7714130045731704078",
-   "url": "https://www.tiktok.com/@headgeek81/video/7714130045731704078",
-   "title": "Watch my key gaming highlights. Thanks for joining the action and cel...",
-   "at": "",
-   "status": "queued"
-  },
-  {
    "id": "7713776608884198670",
    "url": "https://www.tiktok.com/@headgeek81/video/7713776608884198670",
    "title": "",
    "at": "",
-   "status": "needs_download"
-  },
-  {
-   "id": "7710649638629526798",
-   "url": "https://www.tiktok.com/@headgeek81/video/7710649638629526798",
-   "title": "Just for that, I'm taking your hat ...",
-   "at": "",
-   "status": "from_kit"
+   "status": "queued"
   }
  ],
  "runs": [
@@ -252,13 +252,13 @@
    ]
   },
   {
-   "at": "2026-12-01T07:45:28Z",
+   "at": "2026-12-01T08:34:09Z",
    "dry_run": false,
-   "url": "https://github.com/headgeek81/ClipBot/actions/runs/46600722006",
+   "url": "https://github.com/headgeek81/ClipBot/actions/runs/46607838922",
    "events": [
     {
      "kind": "attention",
-     "text": "TikTok video \"7713776608884198670\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7713776608884198670"
+     "text": "TikTok video \"7713771432815152397\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7713771432815152397"
     },
     {
      "kind": "info",
