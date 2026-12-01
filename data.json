@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T08:34:09Z",
+ "generated_at": "2026-12-01T08:59:10Z",
  "since": "2026-11-24",
  "build": "Nov 19 build v3 (fresh rebuild)",
  "clips": [],
@@ -47,11 +47,18 @@
    "status": "queued"
   },
   {
+   "id": "7713776608884198670",
+   "url": "https://www.tiktok.com/@headgeek81/video/7713776608884198670",
+   "title": "",
+   "at": "2026-11-30T01:53:09Z",
+   "status": "needs_download"
+  },
+  {
    "id": "7713771432815152397",
    "url": "https://www.tiktok.com/@headgeek81/video/7713771432815152397",
    "title": "",
    "at": "2026-11-30T01:33:08Z",
-   "status": "needs_download"
+   "status": "queued"
   },
   {
    "id": "7713761093692230926",
@@ -100,7 +107,7 @@
    "url": "https://www.tiktok.com/@headgeek81/video/7712713797349281037",
    "title": "",
    "at": "2026-11-27T05:08:54Z",
-   "status": "queued"
+   "status": "needs_download"
   },
   {
    "id": "7711546928512634125",
@@ -206,13 +213,6 @@
    "title": "Be honest, was that my fault? Come hang out live on Twitch: https://t...",
    "at": "",
    "status": "from_kit"
-  },
-  {
-   "id": "7713776608884198670",
-   "url": "https://www.tiktok.com/@headgeek81/video/7713776608884198670",
-   "title": "",
-   "at": "",
-   "status": "queued"
   }
  ],
  "runs": [
@@ -252,13 +252,17 @@
    ]
   },
   {
-   "at": "2026-12-01T08:34:09Z",
+   "at": "2026-12-01T08:59:10Z",
    "dry_run": false,
-   "url": "https://github.com/headgeek81/ClipBot/actions/runs/46607838922",
+   "url": "https://github.com/headgeek81/ClipBot/actions/runs/46611784802",
    "events": [
     {
      "kind": "attention",
-     "text": "TikTok video \"7713771432815152397\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7713771432815152397"
+     "text": "TikTok video \"7713776608884198670\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7713776608884198670"
+    },
+    {
+     "kind": "attention",
+     "text": "TikTok video \"7712713797349281037\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7712713797349281037"
     },
     {
      "kind": "info",
