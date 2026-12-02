@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T15:12:39Z",
+ "generated_at": "2026-12-02T15:38:59Z",
  "since": "2026-11-24",
  "build": "Nov 19 build v3 (fresh rebuild)",
  "clips": [],
@@ -12,25 +12,18 @@
    "status": "queued"
   },
   {
-   "id": "7714135395113471246",
-   "url": "https://www.tiktok.com/@headgeek81/video/7714135395113471246",
-   "title": "",
-   "at": "2026-12-01T01:05:17Z",
-   "status": "queued"
-  },
-  {
    "id": "7714130227235966221",
    "url": "https://www.tiktok.com/@headgeek81/video/7714130227235966221",
    "title": "",
    "at": "2026-12-01T00:45:16Z",
-   "status": "needs_download"
+   "status": "queued"
   },
   {
    "id": "7714130045731704078",
    "url": "https://www.tiktok.com/@headgeek81/video/7714130045731704078",
    "title": "Watch my key gaming highlights. Thanks for joining the action and celebrating every play. Join my next LIVE for more intense gameplay!",
    "at": "2026-12-01T00:44:47Z",
-   "status": "queued"
+   "status": "needs_download"
   },
   {
    "id": "7714125023484677390",
@@ -61,25 +54,18 @@
    "status": "queued"
   },
   {
-   "id": "7713771432815152397",
-   "url": "https://www.tiktok.com/@headgeek81/video/7713771432815152397",
-   "title": "",
-   "at": "2026-11-30T01:33:08Z",
-   "status": "needs_download"
-  },
-  {
    "id": "7713761093692230926",
    "url": "https://www.tiktok.com/@headgeek81/video/7713761093692230926",
    "title": "",
    "at": "2026-11-30T00:53:07Z",
-   "status": "needs_download"
+   "status": "queued"
   },
   {
    "id": "7713755936816385293",
    "url": "https://www.tiktok.com/@headgeek81/video/7713755936816385293",
    "title": "",
    "at": "2026-11-30T00:33:06Z",
-   "status": "needs_download"
+   "status": "queued"
   },
   {
    "id": "7713743262019800334",
@@ -87,6 +73,20 @@
    "title": "",
    "at": "2026-11-29T23:43:57Z",
    "status": "queued"
+  },
+  {
+   "id": "7710650894630653197",
+   "url": "https://www.tiktok.com/@headgeek81/video/7710650894630653197",
+   "title": "Grand Theft Auto VI is a comedy and I am the punchline. Rate my fail from 1 to 10. Come watch Grand Theft Auto VI get ruined live. Link pinned below.",
+   "at": "2026-11-29T16:00:00Z",
+   "status": "queued"
+  },
+  {
+   "id": "7710650342542675213",
+   "url": "https://www.tiktok.com/@headgeek81/video/7710650342542675213",
+   "title": "Stole Dwight Schrute's car and wrecked it - What do you think Dwight would do about it?",
+   "at": "2026-11-28T16:00:00Z",
+   "status": "from_kit"
   },
   {
    "id": "7710649638629526798",
@@ -201,18 +201,18 @@
    "status": "from_kit"
   },
   {
-   "id": "7710650894630653197",
-   "url": "https://www.tiktok.com/@headgeek81/video/7710650894630653197",
-   "title": "Grand Theft Auto VI is a comedy and I am the punchline. Rate my fail ...",
+   "id": "7714135395113471246",
+   "url": "https://www.tiktok.com/@headgeek81/video/7714135395113471246",
+   "title": "",
    "at": "",
    "status": "queued"
   },
   {
-   "id": "7710650342542675213",
-   "url": "https://www.tiktok.com/@headgeek81/video/7710650342542675213",
-   "title": "Stole Dwight Schrute's car and wrecked it - What do you think Dwight ...",
+   "id": "7713771432815152397",
+   "url": "https://www.tiktok.com/@headgeek81/video/7713771432815152397",
+   "title": "",
    "at": "",
-   "status": "from_kit"
+   "status": "queued"
   }
  ],
  "runs": [
@@ -252,25 +252,13 @@
    ]
   },
   {
-   "at": "2026-12-02T15:12:38Z",
+   "at": "2026-12-02T15:38:58Z",
    "dry_run": false,
-   "url": "https://github.com/headgeek81/ClipBot/actions/runs/46910449777",
+   "url": "https://github.com/headgeek81/ClipBot/actions/runs/46916778915",
    "events": [
     {
      "kind": "attention",
-     "text": "TikTok video \"7714130227235966221\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7714130227235966221"
-    },
-    {
-     "kind": "attention",
-     "text": "TikTok video \"7713771432815152397\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7713771432815152397"
-    },
-    {
-     "kind": "attention",
-     "text": "TikTok video \"7713761093692230926\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7713761093692230926"
-    },
-    {
-     "kind": "attention",
-     "text": "TikTok video \"7713755936816385293\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7713755936816385293"
+     "text": "TikTok video \"Watch my key gaming highlights. Thanks for joining the action and celebrating every play. Join my next LIVE for more intense gameplay!\" needs to be downloaded by hand and posted elsewher"
     },
     {
      "kind": "info",
