@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T19:32:32Z",
+ "generated_at": "2026-12-03T20:12:35Z",
  "since": "2026-11-24",
  "build": "Nov 19 build v3 (fresh rebuild)",
  "clips": [],
@@ -26,11 +26,18 @@
    "status": "queued"
   },
   {
+   "id": "7714135395113471246",
+   "url": "https://www.tiktok.com/@headgeek81/video/7714135395113471246",
+   "title": "",
+   "at": "2026-12-01T01:05:17Z",
+   "status": "queued"
+  },
+  {
    "id": "7714130227235966221",
    "url": "https://www.tiktok.com/@headgeek81/video/7714130227235966221",
    "title": "",
    "at": "2026-12-01T00:45:16Z",
-   "status": "queued"
+   "status": "needs_download"
   },
   {
    "id": "7714130045731704078",
@@ -68,11 +75,11 @@
    "status": "queued"
   },
   {
-   "id": "7713761093692230926",
-   "url": "https://www.tiktok.com/@headgeek81/video/7713761093692230926",
+   "id": "7713755936816385293",
+   "url": "https://www.tiktok.com/@headgeek81/video/7713755936816385293",
    "title": "",
-   "at": "2026-11-30T00:53:07Z",
-   "status": "needs_download"
+   "at": "2026-11-30T00:33:06Z",
+   "status": "queued"
   },
   {
    "id": "7713743262019800334",
@@ -86,7 +93,7 @@
    "url": "https://www.tiktok.com/@headgeek81/video/7710650894630653197",
    "title": "Grand Theft Auto VI is a comedy and I am the punchline. Rate my fail from 1 to 10. Come watch Grand Theft Auto VI get ruined live. Link pinned below.",
    "at": "2026-11-29T16:00:00Z",
-   "status": "queued"
+   "status": "needs_download"
   },
   {
    "id": "7711546928512634125",
@@ -194,25 +201,18 @@
    "status": "from_kit"
   },
   {
-   "id": "7714135395113471246",
-   "url": "https://www.tiktok.com/@headgeek81/video/7714135395113471246",
+   "id": "7714125023484677390",
+   "url": "https://www.tiktok.com/@headgeek81/video/7714125023484677390",
    "title": "",
    "at": "",
    "status": "queued"
   },
   {
-   "id": "7714125023484677390",
-   "url": "https://www.tiktok.com/@headgeek81/video/7714125023484677390",
+   "id": "7713761093692230926",
+   "url": "https://www.tiktok.com/@headgeek81/video/7713761093692230926",
    "title": "",
    "at": "",
-   "status": "needs_download"
-  },
-  {
-   "id": "7713755936816385293",
-   "url": "https://www.tiktok.com/@headgeek81/video/7713755936816385293",
-   "title": "",
-   "at": "",
-   "status": "needs_download"
+   "status": "queued"
   }
  ],
  "runs": [
@@ -252,21 +252,17 @@
    ]
   },
   {
-   "at": "2026-12-03T19:32:31Z",
+   "at": "2026-12-03T20:12:34Z",
    "dry_run": false,
-   "url": "https://github.com/headgeek81/ClipBot/actions/runs/47185833306",
+   "url": "https://github.com/headgeek81/ClipBot/actions/runs/47193091272",
    "events": [
     {
      "kind": "attention",
-     "text": "TikTok video \"7714125023484677390\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7714125023484677390"
+     "text": "TikTok video \"7714130227235966221\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7714130227235966221"
     },
     {
      "kind": "attention",
-     "text": "TikTok video \"7713761093692230926\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7713761093692230926"
-    },
-    {
-     "kind": "attention",
-     "text": "TikTok video \"7713755936816385293\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7713755936816385293"
+     "text": "TikTok video \"Grand Theft Auto VI is a comedy and I am the punchline. Rate my fail from 1 to 10. Come watch Grand Theft Auto VI get ruined live. Link pinned below.\" needs to be downloaded by hand and "
     },
     {
      "kind": "info",
