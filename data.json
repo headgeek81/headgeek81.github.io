@@ -1,28 +1,21 @@
 {
- "generated_at": "2026-12-05T00:57:21Z",
+ "generated_at": "2026-12-05T01:49:05Z",
  "since": "2026-11-24",
  "build": "Nov 19 build v3 (fresh rebuild)",
  "clips": [],
  "tiktok_posted": [
   {
+   "id": "7715621724951252237",
+   "url": "https://www.tiktok.com/@headgeek81/video/7715621724951252237",
+   "title": "",
+   "at": "2026-12-05T01:13:11Z",
+   "status": "queued"
+  },
+  {
    "id": "7715616595191614733",
    "url": "https://www.tiktok.com/@headgeek81/video/7715616595191614733",
    "title": "",
    "at": "2026-12-05T00:53:10Z",
-   "status": "queued"
-  },
-  {
-   "id": "7715611418837437710",
-   "url": "https://www.tiktok.com/@headgeek81/video/7715611418837437710",
-   "title": "",
-   "at": "2026-12-05T00:33:09Z",
-   "status": "queued"
-  },
-  {
-   "id": "7715606256072805662",
-   "url": "https://www.tiktok.com/@headgeek81/video/7715606256072805662",
-   "title": "",
-   "at": "2026-12-05T00:13:08Z",
    "status": "queued"
   },
   {
@@ -65,6 +58,13 @@
    "url": "https://www.tiktok.com/@headgeek81/video/7714130227235966221",
    "title": "",
    "at": "2026-12-01T00:45:16Z",
+   "status": "needs_download"
+  },
+  {
+   "id": "7714130045731704078",
+   "url": "https://www.tiktok.com/@headgeek81/video/7714130045731704078",
+   "title": "Watch my key gaming highlights. Thanks for joining the action and celebrating every play. Join my next LIVE for more intense gameplay!",
+   "at": "2026-12-01T00:44:47Z",
    "status": "queued"
   },
   {
@@ -79,20 +79,13 @@
    "url": "https://www.tiktok.com/@headgeek81/video/7713781728040488206",
    "title": "",
    "at": "2026-11-30T02:13:09Z",
-   "status": "queued"
+   "status": "needs_download"
   },
   {
    "id": "7713776608884198670",
    "url": "https://www.tiktok.com/@headgeek81/video/7713776608884198670",
    "title": "",
    "at": "2026-11-30T01:53:09Z",
-   "status": "queued"
-  },
-  {
-   "id": "7713771432815152397",
-   "url": "https://www.tiktok.com/@headgeek81/video/7713771432815152397",
-   "title": "",
-   "at": "2026-11-30T01:33:08Z",
    "status": "queued"
   },
   {
@@ -201,11 +194,18 @@
    "status": "from_kit"
   },
   {
-   "id": "7714130045731704078",
-   "url": "https://www.tiktok.com/@headgeek81/video/7714130045731704078",
-   "title": "Watch my key gaming highlights. Thanks for joining the action and cel...",
+   "id": "7715611418837437710",
+   "url": "https://www.tiktok.com/@headgeek81/video/7715611418837437710",
+   "title": "",
    "at": "",
-   "status": "queued"
+   "status": "needs_download"
+  },
+  {
+   "id": "7715606256072805662",
+   "url": "https://www.tiktok.com/@headgeek81/video/7715606256072805662",
+   "title": "",
+   "at": "",
+   "status": "needs_download"
   },
   {
    "id": "7714125023484677390",
@@ -252,10 +252,26 @@
    ]
   },
   {
-   "at": "2026-12-05T00:57:21Z",
+   "at": "2026-12-05T01:49:05Z",
    "dry_run": false,
-   "url": "https://github.com/headgeek81/ClipBot/actions/runs/47457866405",
+   "url": "https://github.com/headgeek81/ClipBot/actions/runs/47463467179",
    "events": [
+    {
+     "kind": "attention",
+     "text": "TikTok video \"7715611418837437710\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7715611418837437710"
+    },
+    {
+     "kind": "attention",
+     "text": "TikTok video \"7715606256072805662\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7715606256072805662"
+    },
+    {
+     "kind": "attention",
+     "text": "TikTok video \"7714130227235966221\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7714130227235966221"
+    },
+    {
+     "kind": "attention",
+     "text": "TikTok video \"7713781728040488206\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7713781728040488206"
+    },
     {
      "kind": "info",
      "text": "Everything is scheduled for the next 14 days, so \"Back to Vice City WE OUT HERE\" waits for a later run."
