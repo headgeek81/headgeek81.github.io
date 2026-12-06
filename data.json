@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T00:02:23Z",
+ "generated_at": "2026-12-06T00:59:48Z",
  "since": "2026-11-24",
  "build": "Nov 19 build v3 (fresh rebuild)",
  "clips": [],
@@ -10,6 +10,13 @@
    "title": "Uno Reverse Guy tried to rob me so I robbed him first Full Grand Theft Auto VI streams on Twitch. Link pinned below.",
    "at": "2026-12-05T16:55:00Z",
    "status": "from_kit"
+  },
+  {
+   "id": "7715621724951252237",
+   "url": "https://www.tiktok.com/@headgeek81/video/7715621724951252237",
+   "title": "",
+   "at": "2026-12-05T01:13:11Z",
+   "status": "needs_download"
   },
   {
    "id": "7715616595191614733",
@@ -23,14 +30,14 @@
    "url": "https://www.tiktok.com/@headgeek81/video/7715611418837437710",
    "title": "",
    "at": "2026-12-05T00:33:09Z",
-   "status": "needs_download"
+   "status": "queued"
   },
   {
    "id": "7715606256072805662",
    "url": "https://www.tiktok.com/@headgeek81/video/7715606256072805662",
    "title": "",
    "at": "2026-12-05T00:13:08Z",
-   "status": "queued"
+   "status": "needs_download"
   },
   {
    "id": "7711391492547300622",
@@ -40,18 +47,18 @@
    "status": "queued"
   },
   {
-   "id": "7711390748259798285",
-   "url": "https://www.tiktok.com/@headgeek81/video/7711390748259798285",
-   "title": "Chasing Bigfoot More Grand Theft Auto VI gameplay live on Twitch. Link pinned below.",
-   "at": "2026-12-03T16:55:00Z",
-   "status": "from_kit"
-  },
-  {
    "id": "7711390085278649614",
    "url": "https://www.tiktok.com/@headgeek81/video/7711390085278649614",
    "title": "Cal's not drunk enough for THAT",
    "at": "2026-12-02T16:50:00Z",
    "status": "from_kit"
+  },
+  {
+   "id": "7711388556974968078",
+   "url": "https://www.tiktok.com/@headgeek81/video/7711388556974968078",
+   "title": "Say something else! More Grand Theft Auto VI gameplay live on Twitch. Link pinned below.",
+   "at": "2026-12-01T16:45:00Z",
+   "status": "queued"
   },
   {
    "id": "7714135395113471246",
@@ -201,18 +208,11 @@
    "status": "queued"
   },
   {
-   "id": "7715621724951252237",
-   "url": "https://www.tiktok.com/@headgeek81/video/7715621724951252237",
-   "title": "",
+   "id": "7711390748259798285",
+   "url": "https://www.tiktok.com/@headgeek81/video/7711390748259798285",
+   "title": "Chasing Bigfoot More Grand Theft Auto VI gameplay live on Twit...",
    "at": "",
-   "status": "queued"
-  },
-  {
-   "id": "7711388556974968078",
-   "url": "https://www.tiktok.com/@headgeek81/video/7711388556974968078",
-   "title": "Say something else! More Grand Theft Auto VI gameplay live on Twitch....",
-   "at": "",
-   "status": "needs_download"
+   "status": "from_kit"
   }
  ],
  "runs": [
@@ -252,17 +252,17 @@
    ]
   },
   {
-   "at": "2026-12-06T00:02:23Z",
+   "at": "2026-12-06T00:59:48Z",
    "dry_run": false,
-   "url": "https://github.com/headgeek81/ClipBot/actions/runs/47585345697",
+   "url": "https://github.com/headgeek81/ClipBot/actions/runs/47590518866",
    "events": [
     {
      "kind": "attention",
-     "text": "TikTok video \"7715611418837437710\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7715611418837437710"
+     "text": "TikTok video \"7715621724951252237\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7715621724951252237"
     },
     {
      "kind": "attention",
-     "text": "TikTok video \"Say something else! More Grand Theft Auto VI gameplay live on Twitch....\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/771138855697496807"
+     "text": "TikTok video \"7715606256072805662\" needs to be downloaded by hand and posted elsewhere: https://www.tiktok.com/@headgeek81/video/7715606256072805662"
     },
     {
      "kind": "info",
