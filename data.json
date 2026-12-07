@@ -1,9 +1,30 @@
 {
- "generated_at": "2026-12-07T00:13:34Z",
+ "generated_at": "2026-12-07T01:14:14Z",
  "since": "2026-11-24",
  "build": "Nov 19 build v3 (fresh rebuild)",
  "clips": [],
  "tiktok_posted": [
+  {
+   "id": "7716360731268009229",
+   "url": "https://www.tiktok.com/@headgeek81/video/7716360731268009229",
+   "title": "",
+   "at": "2026-12-07T01:00:59Z",
+   "status": "queued"
+  },
+  {
+   "id": "7716355572152421662",
+   "url": "https://www.tiktok.com/@headgeek81/video/7716355572152421662",
+   "title": "",
+   "at": "2026-12-07T00:40:58Z",
+   "status": "queued"
+  },
+  {
+   "id": "7716350404325395726",
+   "url": "https://www.tiktok.com/@headgeek81/video/7716350404325395726",
+   "title": "",
+   "at": "2026-12-07T00:20:57Z",
+   "status": "queued"
+  },
   {
    "id": "7711392740038151438",
    "url": "https://www.tiktok.com/@headgeek81/video/7711392740038151438",
@@ -86,27 +107,6 @@
    "url": "https://www.tiktok.com/@headgeek81/video/7714135395113471246",
    "title": "",
    "at": "2026-12-01T01:05:17Z",
-   "status": "queued"
-  },
-  {
-   "id": "7714130227235966221",
-   "url": "https://www.tiktok.com/@headgeek81/video/7714130227235966221",
-   "title": "",
-   "at": "2026-12-01T00:45:16Z",
-   "status": "queued"
-  },
-  {
-   "id": "7714130045731704078",
-   "url": "https://www.tiktok.com/@headgeek81/video/7714130045731704078",
-   "title": "Watch my key gaming highlights. Thanks for joining the action and celebrating every play. Join my next LIVE for more intense gameplay!",
-   "at": "2026-12-01T00:44:47Z",
-   "status": "queued"
-  },
-  {
-   "id": "7714125023484677390",
-   "url": "https://www.tiktok.com/@headgeek81/video/7714125023484677390",
-   "title": "",
-   "at": "2026-12-01T00:25:15Z",
    "status": "queued"
   },
   {
@@ -252,9 +252,9 @@
    ]
   },
   {
-   "at": "2026-12-07T00:13:34Z",
+   "at": "2026-12-07T01:14:14Z",
    "dry_run": false,
-   "url": "https://github.com/headgeek81/ClipBot/actions/runs/47720764208",
+   "url": "https://github.com/headgeek81/ClipBot/actions/runs/47727356405",
    "events": [
     {
      "kind": "info",
