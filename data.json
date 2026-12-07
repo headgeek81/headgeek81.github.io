@@ -1,42 +1,8 @@
 {
- "generated_at": "2026-12-06T23:24:01Z",
+ "generated_at": "2026-12-07T00:13:34Z",
  "since": "2026-11-24",
  "build": "Nov 19 build v3 (fresh rebuild)",
- "clips": [
-  {
-   "id": "BlindingRepleteBearDatSheffy-q4PTasOSdBF5XV_-",
-   "title": "Back to Vice City WE OUT HERE",
-   "game": "Grand Theft Auto VI",
-   "source": "twitch",
-   "origin_url": "https://www.twitch.tv/headgeek81/clip/BlindingRepleteBearDatSheffy-q4PTasOSdBF5XV_-",
-   "made": "2026-12-06T23:23:55Z",
-   "slot": "2026-12-20T17:00:00Z",
-   "caption_mode": "none",
-   "yt_id": "j8c2sm8SCmM",
-   "yt_url": "https://youtu.be/j8c2sm8SCmM",
-   "yt_error": "",
-   "captions": {
-    "yt_title": "Back to Vice City WE OUT HERE | Grand Theft Auto VI #Shorts",
-    "yt_desc": "Back to Vice City WE OUT HERE in Grand Theft Auto VI.\n\nWatch me play LIVE on Twitch: https://twitch.tv/headgeek81\nSubscribe for more chaos: youtube.com/@HeadGeek81\n\nHeadGeek81 is a gaming streamer on Twitch. Clips from Grand Theft Auto VI, loud reactions, jump scares and unfiltered live moments. Follow and come hang out: https://twitch.tv/headgeek81\n\n#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer #GamerCommunity",
-    "yt_tags": [
-     "Grand Theft Auto VI gameplay",
-     "gaming",
-     "twitch streamer",
-     "HeadGeek81",
-     "gaming clips",
-     "twitch clips",
-     "funny gaming moments"
-    ],
-    "fb": "Back to Vice City WE OUT HERE (Grand Theft Auto VI)\n\nLIVE on Twitch: twitch.tv/headgeek81 \ud83c\udfae\nFull video on YouTube: https://youtu.be/j8c2sm8SCmM\n#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer",
-    "ig": "Back to Vice City WE OUT HERE (Grand Theft Auto VI)\n\nCatch me LIVE on Twitch: twitch.tv/headgeek81 (link in bio) \ud83c\udfae\n#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer #GamerCommunity #TwitchClips",
-    "tt": "Back to Vice City WE OUT HERE (Grand Theft Auto VI)\n#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer",
-    "tt_comment": "Catch the full run LIVE on Twitch: twitch.tv/headgeek81 \ud83c\udfae #GrandTheftAutoVI #GamingCommunity #GameplayClips",
-    "fb_comment": "Which part got YOU? Drop the timestamp below \ud83d\udc47",
-    "tags": "#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer #GamerCommunity #TwitchClips"
-   },
-   "video_url": "https://github.com/headgeek81/headgeek81.github.io/releases/download/tiktok/BlindingRepleteBearDatSheffy-q4PTasOSdBF5XV_-.mp4"
-  }
- ],
+ "clips": [],
  "tiktok_posted": [
   {
    "id": "7711392740038151438",
@@ -286,17 +252,13 @@
    ]
   },
   {
-   "at": "2026-12-06T23:24:01Z",
+   "at": "2026-12-07T00:13:34Z",
    "dry_run": false,
-   "url": "https://github.com/headgeek81/ClipBot/actions/runs/47715580413",
+   "url": "https://github.com/headgeek81/ClipBot/actions/runs/47720764208",
    "events": [
     {
-     "kind": "scheduled",
-     "text": "YouTube: \"Back to Vice City WE OUT HERE\" for Dec 20"
-    },
-    {
-     "kind": "kit",
-     "text": "Kit ready: \"Back to Vice City WE OUT HERE\" for Sun Dec 20"
+     "kind": "info",
+     "text": "Everything is scheduled for the next 14 days, so \"Back to Vice City WE OUT HERE\" waits for a later run."
     }
    ]
   }
