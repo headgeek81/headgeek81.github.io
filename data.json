@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T05:44:23Z",
+ "generated_at": "2026-12-08T06:09:21Z",
  "since": "2026-11-24",
  "build": "Nov 19 build v3 (fresh rebuild)",
  "clips": [
@@ -9,11 +9,11 @@
    "game": "Grand Theft Auto VI",
    "source": "twitch",
    "origin_url": "https://www.twitch.tv/headgeek81/clip/CoweringBoldOryxM4xHeh-adfUMxCMRMyaBnh6",
-   "made": "2026-12-08T05:44:19Z",
-   "slot": "2026-12-21T17:00:00Z",
+   "made": "2026-12-08T06:09:17Z",
+   "slot": "2026-12-22T17:00:00Z",
    "caption_mode": "none",
-   "yt_id": "moKfnIiGDfQ",
-   "yt_url": "https://youtu.be/moKfnIiGDfQ",
+   "yt_id": "P9rlNeHepsk",
+   "yt_url": "https://youtu.be/P9rlNeHepsk",
    "yt_error": "",
    "captions": {
     "yt_title": "Back to Vice City WE OUT HERE PATH TO AFFILIATE | Grand Theft Auto VI #Shorts",
@@ -27,7 +27,7 @@
      "twitch clips",
      "funny gaming moments"
     ],
-    "fb": "Back to Vice City WE OUT HERE PATH TO AFFILIATE (Grand Theft Auto VI)\n\nLIVE on Twitch: twitch.tv/headgeek81 \ud83c\udfae\nFull video on YouTube: https://youtu.be/moKfnIiGDfQ\n#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer",
+    "fb": "Back to Vice City WE OUT HERE PATH TO AFFILIATE (Grand Theft Auto VI)\n\nLIVE on Twitch: twitch.tv/headgeek81 \ud83c\udfae\nFull video on YouTube: https://youtu.be/P9rlNeHepsk\n#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer",
     "ig": "Back to Vice City WE OUT HERE PATH TO AFFILIATE (Grand Theft Auto VI)\n\nCatch me LIVE on Twitch: twitch.tv/headgeek81 (link in bio) \ud83c\udfae\n#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer #GamerCommunity #TwitchClips",
     "tt": "Back to Vice City WE OUT HERE PATH TO AFFILIATE (Grand Theft Auto VI)\n#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer",
     "tt_comment": "Catch the full run LIVE on Twitch: twitch.tv/headgeek81 \ud83c\udfae #GrandTheftAutoVI #GamingCommunity #GameplayClips",
@@ -286,17 +286,17 @@
    ]
   },
   {
-   "at": "2026-12-08T05:44:22Z",
+   "at": "2026-12-08T06:09:21Z",
    "dry_run": false,
-   "url": "https://github.com/headgeek81/ClipBot/actions/runs/47996128305",
+   "url": "https://github.com/headgeek81/ClipBot/actions/runs/47999342691",
    "events": [
     {
      "kind": "scheduled",
-     "text": "YouTube: \"Back to Vice City WE OUT HERE PATH TO AFFILIATE\" for Dec 21"
+     "text": "YouTube: \"Back to Vice City WE OUT HERE PATH TO AFFILIATE\" for Dec 22"
     },
     {
      "kind": "kit",
-     "text": "Kit ready: \"Back to Vice City WE OUT HERE PATH TO AFFILIATE\" for Mon Dec 21"
+     "text": "Kit ready: \"Back to Vice City WE OUT HERE PATH TO AFFILIATE\" for Tue Dec 22"
     }
    ]
   }
