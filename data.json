@@ -1,9 +1,16 @@
 {
- "generated_at": "2026-12-08T06:27:54Z",
+ "generated_at": "2026-12-09T02:39:53Z",
  "since": "2026-11-24",
  "build": "Nov 19 build v3 (fresh rebuild)",
  "clips": [],
  "tiktok_posted": [
+  {
+   "id": "7711397057231080717",
+   "url": "https://www.tiktok.com/@headgeek81/video/7711397057231080717",
+   "title": "Beer and corn syrup Cal's watering the plants with his \ud83d\udc40\ud83d\ude05 Full Grand Theft Auto VI streams on Twitch. Link pinned below.",
+   "at": "2026-12-08T17:15:00Z",
+   "status": "from_kit"
+  },
   {
    "id": "7711395534321323278",
    "url": "https://www.tiktok.com/@headgeek81/video/7711395534321323278",
@@ -101,13 +108,6 @@
    "title": "Damn Hippies",
    "at": "2026-12-04T16:55:00Z",
    "status": "queued"
-  },
-  {
-   "id": "7711390748259798285",
-   "url": "https://www.tiktok.com/@headgeek81/video/7711390748259798285",
-   "title": "Chasing Bigfoot More Grand Theft Auto VI gameplay live on Twitch. Link pinned below.",
-   "at": "2026-12-03T16:55:00Z",
-   "status": "from_kit"
   },
   {
    "id": "7711546928512634125",
@@ -252,9 +252,9 @@
    ]
   },
   {
-   "at": "2026-12-08T06:27:54Z",
+   "at": "2026-12-09T02:39:52Z",
    "dry_run": false,
-   "url": "https://github.com/headgeek81/ClipBot/actions/runs/48002212458",
+   "url": "https://github.com/headgeek81/ClipBot/actions/runs/48214453660",
    "events": [
     {
      "kind": "info",
