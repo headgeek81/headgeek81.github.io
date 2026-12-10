@@ -1,9 +1,50 @@
 {
- "generated_at": "2026-12-09T04:09:05Z",
+ "generated_at": "2026-12-10T06:56:23Z",
  "since": "2026-11-24",
  "build": "Nov 19 build v3 (fresh rebuild)",
- "clips": [],
+ "clips": [
+  {
+   "id": "AmazingInnocentHorseBrokeBack-KfxS9vkm3-PTg1SY",
+   "title": "Back to Vice City WE OUT HERE PATH TO AFFILIATE",
+   "game": "Grand Theft Auto VI",
+   "source": "twitch",
+   "origin_url": "https://www.twitch.tv/headgeek81/clip/AmazingInnocentHorseBrokeBack-KfxS9vkm3-PTg1SY",
+   "made": "2026-12-10T06:56:18Z",
+   "slot": "2026-12-23T17:00:00Z",
+   "caption_mode": "none",
+   "yt_id": "sBk9uzBxz0w",
+   "yt_url": "https://youtu.be/sBk9uzBxz0w",
+   "yt_error": "",
+   "captions": {
+    "yt_title": "Back to Vice City WE OUT HERE PATH TO AFFILIATE | Grand Theft Auto VI #Shorts",
+    "yt_desc": "Back to Vice City WE OUT HERE PATH TO AFFILIATE in Grand Theft Auto VI.\n\nWatch me play LIVE on Twitch: https://twitch.tv/headgeek81\nSubscribe for more chaos: youtube.com/@HeadGeek81\n\nHeadGeek81 is a gaming streamer on Twitch. Clips from Grand Theft Auto VI, loud reactions, jump scares and unfiltered live moments. Follow and come hang out: https://twitch.tv/headgeek81\n\n#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer #GamerCommunity",
+    "yt_tags": [
+     "Grand Theft Auto VI gameplay",
+     "gaming",
+     "twitch streamer",
+     "HeadGeek81",
+     "gaming clips",
+     "twitch clips",
+     "funny gaming moments"
+    ],
+    "fb": "Back to Vice City WE OUT HERE PATH TO AFFILIATE (Grand Theft Auto VI)\n\nLIVE on Twitch: twitch.tv/headgeek81 \ud83c\udfae\nFull video on YouTube: https://youtu.be/sBk9uzBxz0w\n#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer",
+    "ig": "Back to Vice City WE OUT HERE PATH TO AFFILIATE (Grand Theft Auto VI)\n\nCatch me LIVE on Twitch: twitch.tv/headgeek81 (link in bio) \ud83c\udfae\n#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer #GamerCommunity #TwitchClips",
+    "tt": "Back to Vice City WE OUT HERE PATH TO AFFILIATE (Grand Theft Auto VI)\n#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer",
+    "tt_comment": "Catch the full run LIVE on Twitch: twitch.tv/headgeek81 \ud83c\udfae #GrandTheftAutoVI #GamingCommunity #GameplayClips",
+    "fb_comment": "What game should I play next? Best pick gets played LIVE on Twitch: twitch.tv/headgeek81",
+    "tags": "#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer #GamerCommunity #TwitchClips"
+   },
+   "video_url": "https://github.com/headgeek81/headgeek81.github.io/releases/download/tiktok/AmazingInnocentHorseBrokeBack-KfxS9vkm3-PTg1SY.mp4"
+  }
+ ],
  "tiktok_posted": [
+  {
+   "id": "7712131398852709662",
+   "url": "https://www.tiktok.com/@headgeek81/video/7712131398852709662",
+   "title": "Erectile Dysfunction comics \ud83d\ude05 More Grand Theft Auto VI gameplay live on Twitch. Link pinned below. -men",
+   "at": "2026-12-09T17:45:00Z",
+   "status": "queued"
+  },
   {
    "id": "7711397057231080717",
    "url": "https://www.tiktok.com/@headgeek81/video/7711397057231080717",
@@ -100,13 +141,6 @@
    "url": "https://www.tiktok.com/@headgeek81/video/7715606256072805662",
    "title": "",
    "at": "2026-12-05T00:13:08Z",
-   "status": "queued"
-  },
-  {
-   "id": "7711391492547300622",
-   "url": "https://www.tiktok.com/@headgeek81/video/7711391492547300622",
-   "title": "Damn Hippies",
-   "at": "2026-12-04T16:55:00Z",
    "status": "queued"
   },
   {
@@ -252,13 +286,17 @@
    ]
   },
   {
-   "at": "2026-12-09T04:09:05Z",
+   "at": "2026-12-10T06:56:23Z",
    "dry_run": false,
-   "url": "https://github.com/headgeek81/ClipBot/actions/runs/48225925918",
+   "url": "https://github.com/headgeek81/ClipBot/actions/runs/48490930490",
    "events": [
     {
-     "kind": "info",
-     "text": "Everything is scheduled for the next 14 days, so \"Back to Vice City WE OUT HERE PATH TO AFFILIATE\" waits for a later run."
+     "kind": "scheduled",
+     "text": "YouTube: \"Back to Vice City WE OUT HERE PATH TO AFFILIATE\" for Dec 23"
+    },
+    {
+     "kind": "kit",
+     "text": "Kit ready: \"Back to Vice City WE OUT HERE PATH TO AFFILIATE\" for Wed Dec 23"
     }
    ]
   }
