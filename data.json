@@ -1,42 +1,8 @@
 {
- "generated_at": "2026-12-12T09:34:02Z",
+ "generated_at": "2026-12-12T10:08:00Z",
  "since": "2026-11-24",
  "build": "Nov 19 build v3 (fresh rebuild)",
- "clips": [
-  {
-   "id": "NurturingYummyCatHassanChop-rFLShfOV7vNiMdBz",
-   "title": "Back to Vice City WE OUT HERE PATH TO AFFILIATE",
-   "game": "Grand Theft Auto VI",
-   "source": "twitch",
-   "origin_url": "https://www.twitch.tv/headgeek81/clip/NurturingYummyCatHassanChop-rFLShfOV7vNiMdBz",
-   "made": "2026-12-12T09:33:57Z",
-   "slot": "2026-12-26T17:00:00Z",
-   "caption_mode": "none",
-   "yt_id": "s6AZ3LPWveY",
-   "yt_url": "https://youtu.be/s6AZ3LPWveY",
-   "yt_error": "",
-   "captions": {
-    "yt_title": "Back to Vice City WE OUT HERE PATH TO AFFILIATE | Grand Theft Auto VI #Shorts",
-    "yt_desc": "Back to Vice City WE OUT HERE PATH TO AFFILIATE in Grand Theft Auto VI.\n\nWatch me play LIVE on Twitch: https://twitch.tv/headgeek81\nSubscribe for more chaos: youtube.com/@HeadGeek81\n\nHeadGeek81 is a gaming streamer on Twitch. Clips from Grand Theft Auto VI, loud reactions, jump scares and unfiltered live moments. Follow and come hang out: https://twitch.tv/headgeek81\n\n#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer #GamerCommunity",
-    "yt_tags": [
-     "Grand Theft Auto VI gameplay",
-     "gaming",
-     "twitch streamer",
-     "HeadGeek81",
-     "gaming clips",
-     "twitch clips",
-     "funny gaming moments"
-    ],
-    "fb": "Back to Vice City WE OUT HERE PATH TO AFFILIATE (Grand Theft Auto VI)\n\nLIVE on Twitch: twitch.tv/headgeek81 \ud83c\udfae\nFull video on YouTube: https://youtu.be/s6AZ3LPWveY\n#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer",
-    "ig": "Back to Vice City WE OUT HERE PATH TO AFFILIATE (Grand Theft Auto VI)\n\nCatch me LIVE on Twitch: twitch.tv/headgeek81 (link in bio) \ud83c\udfae\n#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer #GamerCommunity #TwitchClips",
-    "tt": "Back to Vice City WE OUT HERE PATH TO AFFILIATE (Grand Theft Auto VI)\n#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer",
-    "tt_comment": "Catch the full run LIVE on Twitch: twitch.tv/headgeek81 \ud83c\udfae #GrandTheftAutoVI #GamingCommunity #GameplayClips",
-    "fb_comment": "Which part got YOU? Drop the timestamp below \ud83d\udc47",
-    "tags": "#GrandTheftAutoVI #GamingCommunity #GameplayClips #FunnyGaming #PCGaming #GamerLife #HeadGeek81 #TwitchStreamer #GamingClips #LiveStreamer #GamerCommunity #TwitchClips"
-   },
-   "video_url": "https://github.com/headgeek81/headgeek81.github.io/releases/download/tiktok/NurturingYummyCatHassanChop-rFLShfOV7vNiMdBz.mp4"
-  }
- ],
+ "clips": [],
  "tiktok_posted": [
   {
    "id": "7718234918425333006",
@@ -286,17 +252,13 @@
    ]
   },
   {
-   "at": "2026-12-12T09:34:02Z",
+   "at": "2026-12-12T10:08:00Z",
    "dry_run": false,
-   "url": "https://github.com/headgeek81/ClipBot/actions/runs/48958050549",
+   "url": "https://github.com/headgeek81/ClipBot/actions/runs/48961296105",
    "events": [
     {
-     "kind": "scheduled",
-     "text": "YouTube: \"Back to Vice City WE OUT HERE PATH TO AFFILIATE\" for Dec 26"
-    },
-    {
-     "kind": "kit",
-     "text": "Kit ready: \"Back to Vice City WE OUT HERE PATH TO AFFILIATE\" for Sat Dec 26"
+     "kind": "info",
+     "text": "Everything is scheduled for the next 14 days, so \"Back to Vice City WE OUT HERE PATH TO AFFILIATE\" waits for a later run."
     }
    ]
   }
