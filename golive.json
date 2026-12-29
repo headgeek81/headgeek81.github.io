@@ -1,10 +1,6 @@
 {
- "generated_at": "2026-12-28T18:56:26Z",
+ "generated_at": "2026-12-29T00:11:20Z",
  "checks": [
-  {
-   "at": "2026-12-18T00:43:21Z",
-   "live": false
-  },
   {
    "at": "2026-12-18T01:13:37Z",
    "live": true,
@@ -128,6 +124,14 @@
   {
    "at": "2026-12-28T18:56:26Z",
    "live": false
+  },
+  {
+   "at": "2026-12-29T00:11:20Z",
+   "live": true,
+   "title": "Scary Time Chat Random HORROR game",
+   "game": "Bleeding Nightmare",
+   "facebook": "posted",
+   "instagram": "posted"
   }
  ]
 }
